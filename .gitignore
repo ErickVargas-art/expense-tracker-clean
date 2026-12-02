@@ -1,0 +1,15 @@
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+
+# Local data and logs
+data/
+*.log
+
+# Secrets and personal configuration
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
